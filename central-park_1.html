@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Central Park Condomínio Clube — Sair do Aluguel em Sumaré/Campinas</title>
+  <meta name="description" content="Apartamentos 2 dormitórios com lazer completo em Sumaré. A partir de R$219.000. Financiamento pela Caixa. Fale com a Bia Mendes Imóveis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --orange:   #f4622a;
+      --orange-d: #d94e1a;
+      --teal:     #1cb8b2;
+      --teal-d:   #138f8a;
+      --navy:     #0d2a4a;
+      --navy-l:   #1a3a5c;
+      --green:    #5cb84a;
+      --yellow:   #f5c518;
+      --white:    #ffffff;
+      --off:      #f8f5f0;
+      --text:     #1a1a1a;
+      --muted:    #5a6272;
+      --border:   #e0ddd8;
+      --font-h:   'Poppins', sans-serif;
+      --font-b:   'Poppins', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: var(--font-b); background: var(--off); color: var(--text); overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .85rem 1.2rem;
+      border-bottom: 3px solid var(--orange);
+    }
+    .nav-brand {
+      font-family: var(--font-h);
+      font-size: .95rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.2;
+    }
+    .nav-brand span { display: block; font-size: .6rem; font-weight: 400; color: var(--teal); letter-spacing: .12em; text-transform: uppercase; margin-top: .1rem; }
+    .nav-btn {
+      background: var(--orange);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: .6rem 1.1rem;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-img {
+      position: absolute; inset: 0;
+      background: url('https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_Guarita_02_HR.jpg') center center / cover no-repeat;
+    }
+    .hero-img::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(13,42,74,0.72) 0%,
+        rgba(13,42,74,0.55) 40%,
+        rgba(13,42,74,0.92) 100%
+      );
+    }
+    .hero-body {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 6rem 1.4rem 2rem;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: .35rem .9rem;
+      border-radius: 2px;
+      margin-bottom: 1.1rem;
+      width: fit-content;
+    }
+    .hero h1 {
+      font-family: var(--font-h);
+      font-size: clamp(2rem, 8vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.07;
+      color: var(--white);
+      margin-bottom: .9rem;
+    }
+    .hero h1 em { color: var(--yellow); font-style: normal; }
+    .hero-sub {
+      font-size: 1rem;
+      font-weight: 300;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.65;
+      margin-bottom: 1.8rem;
+      max-width: 480px;
+    }
+    .hero-price {
+      display: inline-flex;
+      align-items: baseline;
+      gap: .4rem;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: .6rem 1rem;
+      margin-bottom: 1.6rem;
+      border-radius: 2px;
+    }
+    .hero-price-label { font-size: .7rem; color: rgba(255,255,255,0.6); letter-spacing: .1em; text-transform: uppercase; }
+    .hero-price-val { font-family: var(--font-h); font-size: 1.6rem; font-weight: 800; color: var(--yellow); }
+    .hero-price-obs { font-size: .7rem; color: rgba(255,255,255,0.5); }
+    .hero-btns { display: flex; flex-direction: column; gap: .75rem; }
+    .btn-primary {
+      display: block; text-align: center;
+      background: var(--orange);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: .9rem; font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: 1rem 1.5rem;
+      border-radius: 2px;
+      transition: background .2s;
+    }
+    .btn-primary:active { background: var(--orange-d); }
+    .btn-secondary {
+      display: block; text-align: center;
+      background: transparent;
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: .82rem; font-weight: 600;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: .9rem 1.5rem;
+      border: 2px solid rgba(255,255,255,0.45);
+      border-radius: 2px;
+    }
+
+    /* ── STATS BAR ── */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--navy);
+    }
+    .stat {
+      text-align: center;
+      padding: 1.1rem .5rem;
+      border-right: 1px solid rgba(255,255,255,0.08);
+    }
+    .stat:last-child { border-right: none; }
+    .stat-num {
+      font-family: var(--font-h);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--orange);
+      display: block;
+      line-height: 1.1;
+    }
+    .stat-label {
+      font-size: .6rem;
+      font-weight: 400;
+      color: rgba(255,255,255,0.55);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-top: .2rem;
+      display: block;
+    }
+
+    /* ── MOTIVO ── */
+    .motivo {
+      background: var(--orange);
+      padding: 1.4rem 1.4rem;
+      text-align: center;
+    }
+    .motivo p {
+      font-family: var(--font-h);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.5;
+    }
+    .motivo p strong { color: var(--yellow); }
+
+    /* ── SECTION ── */
+    .section { padding: 3rem 1.4rem; }
+    .section-tag {
+      font-family: var(--font-h);
+      font-size: .7rem; font-weight: 700;
+      letter-spacing: .18em; text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: .7rem;
+      display: block;
+    }
+    .section-title {
+      font-family: var(--font-h);
+      font-size: clamp(1.6rem, 5.5vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.12;
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .section-title em { color: var(--orange); font-style: normal; }
+    .section-lead {
+      font-size: .97rem;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    .divider {
+      width: 2.5rem; height: 3px;
+      background: var(--orange);
+      margin: 1rem 0 1.2rem;
+    }
+
+    /* ── DIFERENCIAIS ── */
+    .dif-bg { background: var(--white); }
+    .dif-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 2rem;
+    }
+    .check-list { list-style: none; margin-top: 1.2rem; }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: .7rem;
+      padding: .6rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: .95rem;
+      font-weight: 400;
+      color: var(--text);
+    }
+    .check-list li::before {
+      content: '✓';
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+      margin-top: .05rem;
+    }
+
+    /* ── LAZER ── */
+    .lazer-bg { background: var(--navy); }
+    .lazer-bg .section-title { color: var(--white); }
+    .lazer-bg .section-tag { color: var(--teal); }
+    .lazer-bg .section-lead { color: rgba(255,255,255,0.6); }
+    .lazer-scroll {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      padding: 1.5rem 0 1rem;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .lazer-scroll::-webkit-scrollbar { display: none; }
+    .lazer-card {
+      min-width: 220px;
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .lazer-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+    .lazer-card-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: linear-gradient(0deg, rgba(13,42,74,0.95) 0%, transparent 100%);
+      padding: 2rem 1rem .9rem;
+      font-family: var(--font-h);
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    /* ── ITENS DE LAZER GRID ── */
+    .lazer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .5rem;
+      margin-top: 1.5rem;
+    }
+    .lazer-item {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: .8rem .9rem;
+      font-size: .8rem;
+      color: rgba(255,255,255,0.8);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+    .lazer-item::before {
+      content: '▸';
+      color: var(--teal);
+      font-size: .9rem;
+      flex-shrink: 0;
+    }
+
+    /* ── LOCALIZAÇÃO ── */
+    .local-bg { background: var(--off); }
+    .local-map-img {
+      width: 100%; height: 220px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin: 1.5rem 0;
+    }
+    .local-items { margin-top: .5rem; }
+    .local-item {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      padding: .7rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: .9rem;
+      color: var(--text);
+    }
+    .local-icon {
+      width: 2rem; height: 2rem;
+      background: var(--teal);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .9rem;
+      flex-shrink: 0;
+    }
+    .local-time {
+      margin-left: auto;
+      font-family: var(--font-h);
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--orange);
+      white-space: nowrap;
+    }
+
+    /* ── PLANTA ── */
+    .planta-bg { background: var(--white); }
+    .planta-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .planta-card {
+      border: 2px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .planta-card-header {
+      background: var(--navy);
+      padding: .9rem 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .planta-card-title {
+      font-family: var(--font-h);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .planta-card-tag {
+      background: var(--orange);
+      color: var(--white);
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .25rem .6rem;
+      border-radius: 2px;
+    }
+    .planta-card-body {
+      padding: 1.2rem;
+    }
+    .planta-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .6rem;
+      margin-bottom: 1rem;
+    }
+    .planta-spec {
+      background: var(--off);
+      padding: .7rem;
+      text-align: center;
+      border-radius: 2px;
+    }
+    .planta-spec-val {
+      font-family: var(--font-h);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy);
+      display: block;
+    }
+    .planta-spec-key {
+      font-size: .65rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    /* ── CTA / FORM ── */
+    .cta-bg { background: var(--navy); }
+    .cta-bg .section-title { color: var(--white); }
+    .cta-bg .section-tag { color: var(--teal); }
+    .cta-text { margin-bottom: 2rem; }
+    .cta-text p {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.7;
+      margin-top: .8rem;
+    }
+    .cta-perks { list-style: none; margin-top: 1.2rem; }
+    .cta-perks li {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      padding: .5rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: .92rem;
+      color: rgba(255,255,255,0.8);
+    }
+    .cta-perks li::before { content: '✓'; color: var(--teal); font-weight: 700; }
+    .form-box {
+      background: var(--white);
+      padding: 1.8rem 1.4rem;
+      border-radius: 4px;
+    }
+    .form-box h3 {
+      font-family: var(--font-h);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+    .form-box p {
+      font-size: .88rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+    .form-field { margin-bottom: .9rem; }
+    .form-field label {
+      display: block;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: .35rem;
+    }
+    .form-field input,
+    .form-field select {
+      width: 100%;
+      padding: .9rem 1rem;
+      border: 2px solid var(--border);
+      border-radius: 2px;
+      font-family: var(--font-b);
+      font-size: 1rem;
+      color: var(--text);
+      background: var(--off);
+      outline: none;
+      transition: border-color .2s;
+      appearance: none;
+    }
+    .form-field input:focus,
+    .form-field select:focus { border-color: var(--teal); background: var(--white); }
+    .form-submit {
+      width: 100%;
+      background: var(--orange);
+      color: var(--white);
+      border: none;
+      border-radius: 2px;
+      padding: 1.1rem;
+      font-family: var(--font-h);
+      font-size: .95rem;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: .5rem;
+      transition: background .2s;
+    }
+    .form-submit:active { background: var(--orange-d); }
+    .form-lgpd {
+      font-size: .72rem;
+      color: var(--muted);
+      margin-top: .8rem;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* ── URGÊNCIA ── */
+    .urgency-bar {
+      background: var(--orange);
+      padding: 1rem 1.4rem;
+      text-align: center;
+    }
+    .urgency-bar p {
+      font-family: var(--font-h);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .urgency-bar strong { color: var(--yellow); }
+
+    /* ── DEPOIMENTO / CONSTRUTORA ── */
+    .social-proof { background: var(--off); padding: 2.5rem 1.4rem; text-align: center; }
+    .social-proof-tag {
+      font-size: .7rem; font-weight: 700;
+      letter-spacing: .15em; text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: .6rem;
+      display: block;
+    }
+    .social-proof h3 {
+      font-family: var(--font-h);
+      font-size: 1.3rem; font-weight: 800;
+      color: var(--navy);
+      margin-bottom: .8rem;
+    }
+    .social-proof p {
+      font-size: .9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .social-nums {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.8rem;
+    }
+    .social-num {
+      background: var(--white);
+      padding: 1.2rem 1rem;
+      text-align: center;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    .social-num-val {
+      font-family: var(--font-h);
+      font-size: 1.6rem; font-weight: 800;
+      color: var(--navy);
+      display: block;
+    }
+    .social-num-key {
+      font-size: .7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      padding: 2rem 1.4rem;
+      text-align: center;
+    }
+    .footer-brand {
+      font-family: var(--font-h);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: .5rem;
+    }
+    .footer-brand span { color: var(--teal); }
+    footer p {
+      font-size: .72rem;
+      color: rgba(255,255,255,0.4);
+      line-height: 1.7;
+      margin-top: .5rem;
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed;
+      bottom: 1.5rem; right: 1.5rem;
+      z-index: 200;
+      background: #25d366;
+      width: 3.2rem; height: 3.2rem;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      animation: waPulse 2.5s infinite;
+    }
+    @keyframes waPulse {
+      0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.45); }
+      50%      { box-shadow: 0 4px 28px rgba(37,211,102,0.7); }
+    }
+
+    /* ── REVEAL ── */
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── DESKTOP ── */
+    @media (min-width: 768px) {
+      .hero h1 { font-size: 3.6rem; }
+      .hero-btns { flex-direction: row; }
+      .btn-primary, .btn-secondary { display: inline-block; }
+      .stats-bar { grid-template-columns: repeat(4, 1fr); }
+      .lazer-card { min-width: 280px; }
+      .lazer-card img { height: 340px; }
+      .section { padding: 4.5rem 5vw; }
+      .planta-grid { grid-template-columns: 1fr 1fr; }
+      .cta-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+      .dif-grid-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; margin-top: 2rem; }
+      .dif-img { height: 380px; margin-bottom: 0; border-radius: 4px; }
+      .local-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+      .local-map-img { height: 100%; min-height: 320px; margin: 0; }
+      .social-nums { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    @media (min-width: 1100px) {
+      nav { padding: 1rem 4vw; }
+      .nav-brand { font-size: 1.1rem; }
+      .hero-body { padding: 7rem 6vw 3rem; }
+      .section { padding: 5.5rem 6vw; }
+    }
+  </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4323537864589548');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=4323537864589548&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    Central Park
+    <span>Bia Mendes Imóveis</span>
+  </div>
+  <a href="#form" class="nav-btn">Quero saber mais</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-img"></div>
+  <div class="hero-body">
+    <div class="hero-badge">🏢 Lançamento · Sumaré / Campinas</div>
+    <h1>Seu <em>apartamento próprio</em> chegou ao preço certo.</h1>
+    <p class="hero-sub">Condomínio clube com lazer completo, segurança e parcelas que cabem no bolso. Financiamento pela Caixa. Chega de pagar aluguel.</p>
+    <div class="hero-price">
+      <span class="hero-price-label">A partir de</span>
+      <span class="hero-price-val">R$ 219.000</span>
+      <span class="hero-price-obs">*</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#form" class="btn-primary">📲 Quero receber mais informações</a>
+      <a href="#lazer" class="btn-secondary">Ver o condomínio</a>
+    </div>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-num">508</span><span class="stat-label">Unidades</span></div>
+  <div class="stat"><span class="stat-num">4</span><span class="stat-label">Torres</span></div>
+  <div class="stat"><span class="stat-num">25+</span><span class="stat-label">Itens de lazer</span></div>
+  <div class="stat"><span class="stat-num">CEF</span><span class="stat-label">Financiamento</span></div>
+</div>
+
+<!-- MOTIVO -->
+<div class="motivo">
+  <p>🔥 Preço acessível + lazer completo = <strong>Central Park Condomínio Clube</strong></p>
+</div>
+
+<!-- URGÊNCIA -->
+<div class="urgency-bar reveal">
+  <p>⚡ Lançamento com condições especiais. <strong>Unidades limitadas</strong> — reserve a sua agora!</p>
+</div>
+
+<!-- DIFERENCIAIS -->
+<section class="section dif-bg reveal" id="diferenciais">
+  <span class="section-tag">Por que escolher</span>
+  <h2 class="section-title">Muito mais do que um apartamento. É um <em>estilo de vida.</em></h2>
+  <div class="divider"></div>
+  <p class="section-lead">Um condomínio clube completo entre Sumaré e Campinas. Lazer, segurança e qualidade de vida sem pagar caro por isso.</p>
+
+  <div class="dif-grid-inner">
+    <img class="dif-img reveal" src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_4Torres_02_HR.jpg" alt="4 Torres Central Park" loading="lazy" />
+    <div>
+      <ul class="check-list reveal">
+        <li>2 dormitórios (opção com suíte) com varanda</li>
+        <li>Todas as unidades com vaga de veículo</li>
+        <li>4 torres com visibilidade desimpedida — mais privacidade</li>
+        <li>Portaria blindada com clausura de pedestre</li>
+        <li>Espaço para delivery com ar-condicionado</li>
+        <li>Infraestrutura de ar-condicionado tipo split</li>
+        <li>Hall do térreo entregue decorado e mobiliado</li>
+        <li>Área de lazer entregue equipada e decorada</li>
+        <li>Financiamento pela Caixa Econômica Federal</li>
+        <li>Incorporadora com mais de 2.000 unidades entregues</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LAZER -->
+<section class="section lazer-bg reveal" id="lazer">
+  <span class="section-tag">Lazer completo</span>
+  <h2 class="section-title" style="color:var(--white)">25 itens de lazer. <em style="color:var(--teal)">Tudo incluso.</em></h2>
+  <div class="divider" style="background:var(--teal)"></div>
+  <p class="section-lead">Do Aqua Play ao Mini Golf. Da Churrasqueira com Forno de Pizza ao Crossfit ao ar livre. Você não vai precisar sair de casa.</p>
+
+  <div class="lazer-scroll">
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_Aquaplay_02_HR.jpg" alt="Aqua Play" loading="lazy" />
+      <div class="lazer-card-label">Aqua Play</div>
+    </div>
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_ChurrasqForno_02_HR.jpg" alt="Churrasqueira com Forno de Pizza" loading="lazy" />
+      <div class="lazer-card-label">Churrasqueira + Forno de Pizza</div>
+    </div>
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_Crossfit_02_HR.jpg" alt="Crossfit" loading="lazy" />
+      <div class="lazer-card-label">Crossfit ao ar livre</div>
+    </div>
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_EsperaUber_02_HR.jpg" alt="Ponto de Encontro" loading="lazy" />
+      <div class="lazer-card-label">Ponto de Encontro</div>
+    </div>
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_ChurrasqSimples_02_HR.jpg" alt="Churrasqueira" loading="lazy" />
+      <div class="lazer-card-label">Churrasqueira</div>
+    </div>
+    <div class="lazer-card">
+      <img src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_Guarita_02_HR.jpg" alt="Guarita" loading="lazy" />
+      <div class="lazer-card-label">Guarita Blindada</div>
+    </div>
+  </div>
+
+  <div class="lazer-grid reveal">
+    <div class="lazer-item">Piscina adulto + infantil</div>
+    <div class="lazer-item">Deck molhado + solarium</div>
+    <div class="lazer-item">Playground</div>
+    <div class="lazer-item">Espaço mamãe e bebê</div>
+    <div class="lazer-item">Salão de festas + chopeira</div>
+    <div class="lazer-item">Mini Golf</div>
+    <div class="lazer-item">Pet Place</div>
+    <div class="lazer-item">Horta comunitária</div>
+    <div class="lazer-item">Mini Market</div>
+    <div class="lazer-item">Car Wash</div>
+    <div class="lazer-item">Espaço Zen</div>
+    <div class="lazer-item">Brinquedoteca</div>
+    <div class="lazer-item">Praça com Fire Place</div>
+    <div class="lazer-item">Ponto bike elétrica</div>
+    <div class="lazer-item">Redário</div>
+    <div class="lazer-item">Slack Line</div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="section local-bg reveal" id="localizacao">
+  <span class="section-tag">Localização</span>
+  <h2 class="section-title">No centro de tudo. <em>Entre Sumaré e Campinas.</em></h2>
+  <div class="divider"></div>
+  <p class="section-lead">Bairro Matão, Sumaré/SP — com acesso fácil às Rodovias Dom Pedro I e Anhanguera. Tudo perto de você.</p>
+
+  <div class="local-grid">
+    <div>
+      <div class="local-items reveal">
+        <div class="local-item">
+          <div class="local-icon">🛒</div>
+          <span>GoodBom Supermercado</span>
+          <span class="local-time">3 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">🏫</div>
+          <span>E.E. Wadih Jorge Maluf</span>
+          <span class="local-time">2 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">🏦</div>
+          <span>Banco Bradesco</span>
+          <span class="local-time">5 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">🏪</div>
+          <span>Savegnago Supermercados</span>
+          <span class="local-time">5 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">🎓</div>
+          <span>Unicamp</span>
+          <span class="local-time">19 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">🛍️</div>
+          <span>Shopping Dom Pedro</span>
+          <span class="local-time">21 min</span>
+        </div>
+        <div class="local-item">
+          <div class="local-icon">✈️</div>
+          <span>Aeroporto Viracopos</span>
+          <span class="local-time">26 min</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <img class="local-map-img reveal" src="https://rev3.com.br/wp-content/uploads/2023/02/RBS_Sumare_4Torres_02_HR.jpg" alt="Localização Central Park" loading="lazy" />
+      <p style="font-size:.78rem;color:var(--muted);margin-top:.6rem;">*Distâncias estimadas de carro. Fale com a Bia para saber o endereço exato.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLANTAS -->
+<section class="section planta-bg reveal" id="tipologias">
+  <span class="section-tag">Apartamentos</span>
+  <h2 class="section-title">Escolha o seu <em>tamanho ideal.</em></h2>
+  <div class="divider"></div>
+  <p class="section-lead">Duas tipologias para atender diferentes momentos de vida. Todos com varanda e vaga de carro.</p>
+
+  <div class="planta-grid">
+    <div class="planta-card reveal">
+      <div class="planta-card-header">
+        <span class="planta-card-title">2 Dormitórios</span>
+        <span class="planta-card-tag">380 unidades</span>
+      </div>
+      <div class="planta-card-body">
+        <div class="planta-specs">
+          <div class="planta-spec">
+            <span class="planta-spec-val">43m²</span>
+            <span class="planta-spec-key">Área média</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">1</span>
+            <span class="planta-spec-key">Vaga coberta</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">2</span>
+            <span class="planta-spec-key">Dormitórios</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">1</span>
+            <span class="planta-spec-key">Varanda</span>
+          </div>
+        </div>
+        <a href="#form" class="btn-primary" style="font-size:.82rem;padding:.85rem;">Tenho interesse nesta planta →</a>
+      </div>
+    </div>
+    <div class="planta-card reveal">
+      <div class="planta-card-header">
+        <span class="planta-card-title">2 Dorms. + Suíte</span>
+        <span class="planta-card-tag">128 unidades</span>
+      </div>
+      <div class="planta-card-body">
+        <div class="planta-specs">
+          <div class="planta-spec">
+            <span class="planta-spec-val">50m²</span>
+            <span class="planta-spec-key">Área média</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">1</span>
+            <span class="planta-spec-key">Vaga coberta</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">2</span>
+            <span class="planta-spec-key">Dorms + Suíte</span>
+          </div>
+          <div class="planta-spec">
+            <span class="planta-spec-val">1</span>
+            <span class="planta-spec-key">Varanda</span>
+          </div>
+        </div>
+        <a href="#form" class="btn-primary" style="font-size:.82rem;padding:.85rem;">Tenho interesse nesta planta →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<div class="social-proof reveal">
+  <span class="social-proof-tag">Quem está por trás</span>
+  <h3>Bia Mendes Imóveis + REV³ Incorporadora</h3>
+  <p>Mais de 2.000 unidades lançadas na capital paulista. Incorporadora com histórico comprovado de entrega. Você está em boas mãos.</p>
+  <div class="social-nums">
+    <div class="social-num">
+      <span class="social-num-val">2.000+</span>
+      <span class="social-num-key">Unidades entregues</span>
+    </div>
+    <div class="social-num">
+      <span class="social-num-val">508</span>
+      <span class="social-num-key">Unidades no projeto</span>
+    </div>
+    <div class="social-num">
+      <span class="social-num-val">4</span>
+      <span class="social-num-key">Torres</span>
+    </div>
+    <div class="social-num">
+      <span class="social-num-val">CEF</span>
+      <span class="social-num-key">Financiamento</span>
+    </div>
+  </div>
+</div>
+
+<!-- FORM -->
+<section class="section cta-bg" id="form">
+  <div class="cta-inner">
+    <div class="cta-text reveal">
+      <span class="section-tag">Fale com a Bia</span>
+      <h2 class="section-title" style="color:var(--white);">Pronto para sair do aluguel?</h2>
+      <div class="divider" style="background:var(--teal)"></div>
+      <p>Preencha o formulário ao lado e a Bia Mendes entra em contato com as condições completas, plantão de vendas e simulação de financiamento.</p>
+      <ul class="cta-perks">
+        <li>Atendimento sem compromisso</li>
+        <li>Simulação de financiamento Caixa</li>
+        <li>Condições especiais de lançamento</li>
+        <li>Visita à obra agendada para você</li>
+        <li>Entrada facilitada — parcelas que cabem</li>
+      </ul>
+    </div>
+    <div class="form-box reveal">
+      <h3>Quero saber mais!</h3>
+      <p>Nosso consultor entra em contato rapidinho 🚀</p>
+      <div class="form-field">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" placeholder="Como posso te chamar?" autocomplete="name" />
+      </div>
+      <div class="form-field">
+        <label for="whatsapp">WhatsApp</label>
+        <input type="tel" id="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel" />
+      </div>
+      <div class="form-field">
+        <label for="interesse">Qual planta te interessou?</label>
+        <select id="interesse">
+          <option value="" disabled selected>Selecione</option>
+          <option value="2dorm">2 Dormitórios (~43m²)</option>
+          <option value="suite">2 Dormitórios com Suíte (~50m²)</option>
+          <option value="ambas">Quero ver as duas opções</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="prazo">Prazo para comprar</label>
+        <select id="prazo">
+          <option value="" disabled selected>Selecione</option>
+          <option value="imediato">O mais rápido possível</option>
+          <option value="3meses">Nos próximos 3 meses</option>
+          <option value="6meses">Nos próximos 6 meses</option>
+          <option value="pesquisa">Ainda estou pesquisando</option>
+        </select>
+      </div>
+      <button class="form-submit" onclick="handleSubmit()">📲 Falar com a Bia agora</button>
+      <p class="form-lgpd">Seus dados são usados somente para contato sobre este imóvel. Sem spam.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Bia Mendes <span>Imóveis</span></div>
+  <p>
+    (11) 97372-0853 · Central Park Condomínio Clube<br />
+    Av. Emílio Bosco, 1795 · Bairro Matão · Sumaré/SP
+  </p>
+  <p style="margin-top:1rem;">Imagens meramente ilustrativas. Consulte memorial descritivo e documentação legal.</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/5511973720853?text=Olá!%20Tenho%20interesse%20no%20Central%20Park%20Condomínio%20Clube%20e%20gostaria%20de%20mais%20informações." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Bia Mendes">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<script>
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if(target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+
+  // Form submit
+  function handleSubmit() {
+    const nome = document.getElementById('nome').value.trim();
+    const whatsapp = document.getElementById('whatsapp').value.trim();
+    const interesse = document.getElementById('interesse').value;
+    const prazo = document.getElementById('prazo').value;
+
+    if(!nome || !whatsapp) {
+      alert('Por favor, preencha seu nome e WhatsApp.');
+      return;
+    }
+
+    // Dispara evento Lead no Meta Pixel
+    if(typeof fbq !== 'undefined') fbq('track', 'Lead');
+
+    const msg = encodeURIComponent(
+      `Olá Bia! 👋\n\nTenho interesse no *Central Park Condomínio Clube*.\n\n` +
+      `Nome: ${nome}\nWhatsApp: ${whatsapp}\n` +
+      (interesse ? `Interesse: ${interesse}\n` : '') +
+      (prazo ? `Prazo: ${prazo}\n` : '') +
+      `\nGostaria de saber mais informações!`
+    );
+    window.open(`https://wa.me/5511973720853?text=${msg}`, '_blank');
+  }
+</script>
+</body>
+</html>
